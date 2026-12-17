@@ -52,6 +52,10 @@ Please find my CV [here](../docs/Lexing_Zhang_CV.pdf "Lexing Zhang's CV"){:targe
    [*A Bi-level Optimization Model for Urban Bicycle Lane Planning with a Globally Optimal Branch-and-Price-and-Cut Algorithm.*](https://www.sciencedirect.com/science/article/pii/S1366554526005570?dgcid=coauthor)  
    **Transportation Research Part E: Logistics and Transportation Review**.
 
+2. Mobina Nankali, Simanta Barman, **Lexing Zhang**, Maziar Zamanpour, Michael W. Levin. (Accepted for publication).  
+   *A Globally Optimal Solution Algorithm for the Network Design Problem Involving Dedicating Lanes to Automated Vehicle Platooning.*  
+   **Transportation Research Part C: Emerging Technologies**.
+
 3. Yin Feng, Enjian Yao, Rui Zhang\*, Rongsheng Chen, **Lexing Zhang** (2026).  
    [*Optimization of Electric Vehicle Charging Station Layout Considering Mobile Charging Vehicles.*](https://doi.org/10.1016/j.trd.2026.105488)  
    **Transportation Research Part D: Transport and Environment**.
