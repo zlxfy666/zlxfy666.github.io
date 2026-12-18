@@ -54,7 +54,7 @@ Please find my CV [here](../docs/Lexing_Zhang_CV.pdf "Lexing Zhang's CV"){:targe
 
 2. Mobina Nankali, Simanta Barman, **Lexing Zhang**, Maziar Zamanpour, and Michael W. Levin. (2027).  
    [*A Globally Optimal Solution Algorithm for the Network Design Problem Involving Dedicating Lanes to Automated Vehicle Platooning*](https://doi.org/10.1016/j.trc.2026.106225).  
-   **Transportation Research Part C: Emerging Technologies**, 196 (Part A), 106225.
+   **Transportation Research Part C: Emerging Technologies**.
 
 3. Yin Feng, Enjian Yao, Rui Zhang\*, Rongsheng Chen, **Lexing Zhang** (2026).  
    [*Optimization of Electric Vehicle Charging Station Layout Considering Mobile Charging Vehicles.*](https://doi.org/10.1016/j.trd.2026.105488)  
