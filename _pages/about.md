@@ -52,7 +52,7 @@ Please find my CV [here](../docs/Lexing_Zhang_CV.pdf "Lexing Zhang's CV"){:targe
    [*A Bi-level Optimization Model for Urban Bicycle Lane Planning with a Globally Optimal Branch-and-Price-and-Cut Algorithm.*](https://www.sciencedirect.com/science/article/pii/S1366554526005570?dgcid=coauthor)  
    **Transportation Research Part E: Logistics and Transportation Review**.
 
-2. Mobina Nankali, Simanta Barman, **Lexing Zhang**, Maziar Zamanpour, and Michael W. Levin. (2027).  
+2. Mobina Nankali, Simanta Barman, **Lexing Zhang**, Maziar Zamanpour, and Michael W. Levin\*. (2027).  
    [*A Globally Optimal Solution Algorithm for the Network Design Problem Involving Dedicating Lanes to Automated Vehicle Platooning*](https://doi.org/10.1016/j.trc.2026.106225).  
    **Transportation Research Part C: Emerging Technologies**.
 
